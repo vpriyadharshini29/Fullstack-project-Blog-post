@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Small teaching note:
+   - Tailwind classes are used directly in JSX (e.g., className="bg-white p-4 rounded")
+   - The project uses Tailwind v3.4.3 as requested; ensure your frontend installs this exact version.
+*/
